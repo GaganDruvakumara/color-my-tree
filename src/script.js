@@ -8,6 +8,8 @@ const firebaseConfig = {
   appId: "1:811371109863:web:6c685510084d633dcdb142",
   measurementId: "G-K4DVL1Y59V"
 };
+//exposed secrets but pls don't hack me
+//pretty please :3
 
 firebase.initializeApp(firebaseConfig);
 const db = firebase.database().ref("gifts");
